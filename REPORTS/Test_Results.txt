@@ -1,0 +1,17 @@
+============================= test session starts ==============================
+platform darwin -- Python 3.14.0, pytest-9.2.0, pluggy-1.7.0 -- /Users/haashimsmac/Desktop/SHOPMETRICS/.venv/bin/python
+cachedir: .pytest_cache
+rootdir: /Users/haashimsmac/Desktop/SHOPMETRICS
+plugins: anyio-4.16.0
+collecting ... collected 8 items
+
+tests/test_shopmetrics.py::test_database_integrity PASSED                [ 12%]
+tests/test_shopmetrics.py::test_session_uniqueness PASSED                [ 25%]
+tests/test_shopmetrics.py::test_funnel_order PASSED                      [ 37%]
+tests/test_shopmetrics.py::test_sql_python_funnel_agreement PASSED       [ 50%]
+tests/test_shopmetrics.py::test_kpi_ranges PASSED                        [ 62%]
+tests/test_shopmetrics.py::test_sales_year PASSED                        [ 75%]
+tests/test_shopmetrics.py::test_basket_metrics PASSED                    [ 87%]
+tests/test_shopmetrics.py::test_simulation PASSED                        [100%]
+
+============================== 8 passed in 3.32s ===============================
