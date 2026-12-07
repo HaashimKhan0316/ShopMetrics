@@ -1,4 +1,20 @@
 
+# Cloud database initialization
+import gzip
+import shutil
+from pathlib import Path as CloudPath
+
+_cloud_root = CloudPath(__file__).resolve().parent
+_cloud_db = _cloud_root / "DATA/processed/shopmetrics.db"
+_cloud_archive = _cloud_root / "shopmetrics.db.gz"
+
+if not _cloud_db.exists() and _cloud_archive.exists():
+    _cloud_db.parent.mkdir(parents=True, exist_ok=True)
+    with gzip.open(_cloud_archive, "rb") as src:
+        with open(_cloud_db, "wb") as dst:
+            shutil.copyfileobj(src, dst)
+
+
 import streamlit as st
 import pandas as pd
 import plotly.express as px
